@@ -1,0 +1,15 @@
+{
+  "name": "演练车载接收端",
+  "operations": [
+    "dispatch",
+    "redirect",
+    "recall"
+  ],
+  "identity_fields": [
+    "requestId",
+    "unitId",
+    "assignmentId",
+    "instructionVersion"
+  ],
+  "facts": "受理响应只表示指令已进入车端。执行事件带 assignmentId、instructionVersion、eventId、occurredAt 和状态 received/departed/arrived/released；任何事件都不能替代其他版本确认。"
+}

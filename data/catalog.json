@@ -1,0 +1,60 @@
+{
+  "synthetic": true,
+  "calls": [
+    {
+      "id": "call-a",
+      "address": "演练楼甲",
+      "room": "301",
+      "persons": [
+        "person-a"
+      ]
+    },
+    {
+      "id": "call-b",
+      "address": "演练楼甲",
+      "room": "302",
+      "persons": [
+        "person-b"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "unit-1",
+      "capabilities": [
+        "height",
+        "medical"
+      ]
+    },
+    {
+      "id": "unit-2",
+      "capabilities": [
+        "water"
+      ]
+    },
+    {
+      "id": "unit-3",
+      "capabilities": [
+        "height"
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "id": "operator-a",
+      "role": "call"
+    },
+    {
+      "id": "dispatcher-a",
+      "role": "dispatch"
+    },
+    {
+      "id": "commander-a",
+      "role": "command"
+    },
+    {
+      "id": "dispatcher-b",
+      "role": "dispatch"
+    }
+  ]
+}

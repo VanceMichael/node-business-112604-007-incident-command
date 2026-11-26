@@ -1,0 +1,89 @@
+{
+  "synthetic": true,
+  "records": [
+    {
+      "recordId": "synthetic-01",
+      "kind": "call",
+      "payload": {
+        "callId": "call-a"
+      }
+    },
+    {
+      "recordId": "synthetic-02",
+      "kind": "call",
+      "payload": {
+        "callId": "call-b"
+      }
+    },
+    {
+      "recordId": "synthetic-03",
+      "kind": "dispatch",
+      "payload": {
+        "assignmentId": "assignment-a",
+        "unitId": "unit-1",
+        "incident": "incident-a",
+        "instructionVersion": 1
+      }
+    },
+    {
+      "recordId": "synthetic-04",
+      "kind": "dispatch",
+      "payload": {
+        "assignmentId": "assignment-b",
+        "unitId": "unit-2",
+        "incident": "incident-b",
+        "instructionVersion": 1
+      }
+    },
+    {
+      "recordId": "synthetic-05",
+      "kind": "merge",
+      "payload": {
+        "incidents": [
+          "incident-a",
+          "incident-b"
+        ],
+        "operator": "commander-a"
+      }
+    },
+    {
+      "recordId": "synthetic-06",
+      "kind": "redirect",
+      "payload": {
+        "assignmentId": "assignment-a",
+        "instructionVersion": 2,
+        "target": "room-302"
+      }
+    },
+    {
+      "recordId": "synthetic-07",
+      "kind": "splitReview",
+      "payload": {
+        "reason": "两起独立警情",
+        "calls": [
+          "call-a",
+          "call-b"
+        ]
+      }
+    },
+    {
+      "recordId": "synthetic-08",
+      "kind": "handover",
+      "payload": {
+        "from": "dispatcher-a",
+        "to": "dispatcher-b"
+      }
+    },
+    {
+      "recordId": "synthetic-09",
+      "kind": "unitEvent",
+      "payload": {
+        "eventId": "evt-1",
+        "assignmentId": "assignment-a",
+        "instructionVersion": 1,
+        "status": "departed",
+        "occurredAt": "2026-11-26T08:02:00Z"
+      }
+    }
+  ]
+}
